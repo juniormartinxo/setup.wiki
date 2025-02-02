@@ -1,4 +1,4 @@
-# Mover os comandos de inicialização do SSH para um local mais adequado
+# Configurar a inicialização do SSH corretamente
 
 Crie o arquivo `~/.ssh/agent-startup` (caso não exista):
 
