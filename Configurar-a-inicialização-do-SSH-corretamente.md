@@ -1,5 +1,3 @@
-# Configurar a inicialização do SSH corretamente
-
 Crie o arquivo `~/.ssh/agent-startup` (caso não exista):
 
 ```sh
